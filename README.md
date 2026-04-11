@@ -1,2 +1,1 @@
-# aiskool12
-6jw
+#aiskool12
